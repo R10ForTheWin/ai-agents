@@ -7,6 +7,16 @@ Building applied AI agents for real-world coordination problems in sports, media
 <table>
   <tr>
     <td width="100" align="center" valign="top">
+      <img src="assets/frame-finder.png" width="80">
+    </td>
+    <td valign="top">
+      <strong>Frame-Finder</strong> &nbsp;·&nbsp; <a href="https://github.com/R10ForTheWin/frame-finder">Code</a><br><br>
+      Pulls clean, native-resolution stills from video for pitch decks. It finds every shot, throws out black, blurry and duplicate frames, and lands on the exact frame. Whisper transcripts let you find a moment by what's said. Then it hands off the selects with labelled contact sheets, a manifest and ZIPs sized for upload. Built to pull hundreds of stills from a season of TV episodes, each traceable to its source frame. No upscaling or AI enhancement: what's in the file is what you get.
+    </td>
+  </tr>
+  <tr><td colspan="2"><br></td></tr>
+  <tr>
+    <td width="100" align="center" valign="top">
       <img src="assets/desktopnames.png" width="80">
     </td>
     <td valign="top">
